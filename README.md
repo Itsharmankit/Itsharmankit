@@ -138,7 +138,7 @@
   <a href="https://www.instagram.com/itsharmankit/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" height="40" alt="Instagram"/>
   </a>
-  <a href="https://www.linkedin.com/in/itshamankit/" target="_blank">
+  <a href="https://www.linkedin.com/in/itsharmankit/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn"/>
   </a>
   <a href="https://x.com/itsharmankit" target="_blank">
