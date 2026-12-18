@@ -57,7 +57,11 @@ I design interfaces in Figma and build them in code — clean, accessible, and f
 ### GitHub activity
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/2f81f7/itsharmankit" alt="Contribution graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Itsharmankit/Itsharmankit/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Itsharmankit/Itsharmankit/output/snake.svg" />
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/Itsharmankit/Itsharmankit/output/snake.svg" />
+  </picture>
 </div>
 
 ---
