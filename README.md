@@ -57,7 +57,7 @@ I design interfaces in Figma and build them in code — clean, accessible, and f
 ### GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsharmankit&theme=github-compact&hide_border=true&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF" alt="Contribution graph"/>
+  <img src="https://ghchart.rshah.org/2f81f7/itsharmankit" alt="Contribution graph"/>
 </div>
 
 ---
